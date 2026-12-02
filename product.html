@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="Kris">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timmy Turtle – Jellycat (namaak)</title>
+  <link href="styles/style.css" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+<body>
+
+  <!-- SKIP LINK: onzichtbaar tot je op Tab drukt (WCAG) -->
+  <a href="#main">Skip to main content</a>
+
+  <!-- ========== HEADER (zelfde als homepage, maar logo zonder h1) ========== -->
+  <header>
+
+    <p>
+      <a href="#">Complimentary delivery for Purrks members! →</a>
+    </p>
+
+    <button aria-label="Open menu">☰</button>
+    <button aria-label="Search">🔍</button>
+
+    <!-- Hier is het logo GEEN h1: de h1 is de productnaam -->
+    <a href="index.html">
+      <img src="images/logo.png" alt="Jellycat home">
+    </a>
+
+    <nav aria-label="Account">
+      <ul>
+        <li><a href="#"><img src="images/icoon-ster.svg" alt="Wishlist"></a></li>
+        <li><a href="#"><img src="images/icoon-account.svg" alt="Account"></a></li>
+        <li><a href="#"><img src="images/icoon-mandje.svg" alt="Bag"></a></li>
+      </ul>
+    </nav>
+
+    <nav aria-label="Main menu">
+      <ul>
+        <li><a href="#">New</a></li>
+        <li><a href="#">Explore All</a></li>
+        <li><a href="#">Discover</a></li>
+        <li><a href="#">Animals</a></li>
+        <li><a href="#">Amuseables</a></li>
+        <li><a href="#">Accessories</a></li>
+        <li><a href="#">Baby</a></li>
+        <li><a href="#">Books</a></li>
+        <li><a href="#">Personalised</a></li>
+        <li><a href="#">Gifts</a></li>
+        <li><a href="#">Jelly Journal</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+
+  <!-- ========== MAIN ========== -->
+  <main id="main">
+
+    <!-- Kruimelpad -->
+    <nav aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Discover</a></li>
+        <li><a href="#">Back In Stock</a></li>
+      </ol>
+    </nav>
+
+    <!-- Productinfo: productnaam is de enige h1 -->
+    <section>
+      <h1>Timmy Turtle</h1>
+
+      <!-- Fotogalerij -->
+      <button aria-label="Previous photo">‹</button>
+      <ul>
+        <li><img src="images/timmy-1.jpg" alt="Timmy Turtle, front view"></li>
+        <li><img src="images/timmy-2.jpg" alt="Timmy Turtle, side view"></li>
+        <li><img src="images/timmy-3.jpg" alt="Timmy Turtle, back view"></li>
+      </ul>
+      <button aria-label="Next photo">›</button>
+
+      <p>€50.00</p>
+      <p>⭐ Earn 500 points</p>
+      <p>★★★★★ (125 Reviews)</p>
+
+      <form>
+        <label>
+          Choose a Style
+          <a href="#">How big am I?</a>
+          <select>
+            <option>Medium</option>
+            <option>Big</option>
+          </select>
+        </label>
+
+        <button type="submit">Add to Bag</button>
+      </form>
+
+      <!-- Verlanglijst-knop (JS: klik = hartje gevuld) -->
+      <button>Add to Wishlist</button>
+    </section>
+
+    <!-- Verhaal (blauw blok) -->
+    <section>
+      <ul>
+        <li><h2><button>We say…</button></h2></li>
+        <li><h2><button>You say…</button></h2></li>
+      </ul>
+      <p>Timmy Turtle is quite possibly the grumpiest Jellycat in the whole troupe. It’s not that he wakes up on the wrong side of the bed, it just that life is full of things that are pretty annoying – do I hear you agree?</p>
+      <p>Noisy cinemas, DIY projects and Christmas shopping are just some those items that get right on his nerves. “Give me strength!” Get to know him and you’ll discover a softer side under that shell. Just give it time.</p>
+    </section>
+
+    <!-- Uitklapmenu's (JS: klik op de knop = tekst klapt uit) -->
+    <section>
+      <h2><button>Product Details +</button></h2>
+      <dl>
+        <dt>Dimensions:</dt>
+        <dd>28cm x 20cm x 16cm</dd>
+        <dt>Sitting Height:</dt>
+        <dd>28cm</dd>
+        <dt>Main Materials:</dt>
+        <dd>Polyester</dd>
+        <dt>Inner Filling:</dt>
+        <dd>Polyester Fibres, PE Beans</dd>
+        <dd>Hard Eye</dd>
+        <dt>SKU:</dt>
+        <dd>TIM3TUR</dd>
+      </dl>
+
+      <h2><button>Safety &amp; Care +</button></h2>
+      <dl>
+        <dt>Care Instructions:</dt>
+        <dd>30 degree Celsius wash only; do not tumble dry, dry clean or iron. Check all labels upon arrival of purchase</dd>
+        <dt>Safety Recommendations:</dt>
+        <dd>Suitable from birth</dd>
+        <dd>Tested to and complies with EN71, ASTM, and ISO 8124</dd>
+      </dl>
+
+      <h2><button>Delivery Information +</button></h2>
+      <p>We deliver to more than 150 countries worldwide. The delivery cost will be shown during check out once we know your delivery destination. All applicable sales taxes and duties are included in your order price. For more information about deliveries please visit our website.</p>
+
+      <h2><button>Returns +</button></h2>
+      <p>For more information about our returns policy and how to return an item please visit our <a href="https://eujellycat.zendesk.com/hc/en-gb/articles/17984983869213-How-do-I-make-a-return">Return Information help article</a>. *Please note: we are unable to refund or exchange items that have been personalised.</p>
+    </section>
+
+    <!-- Reviews -->
+    <section>
+      <h2>Reviews</h2>
+      <p>★ 5 (125 Reviews) <a href="#">Write a Review</a></p>
+
+      <aside>
+        <h3>A note on product reviews</h3>
+        <p>Some reviews were submitted by Purrks members who earned a Review Hero badge for sharing their feedback.</p>
+        <p><a href="https://eu.jellycat.com/jellycat-purrks">Join Purrks</a> to earn rewards for reviews, purchases, and more.</p>
+      </aside>
+
+      <ul>
+        <li>
+          <article>
+            <h3>"My spirit animal"</h3>
+            <p>★★★★★</p>
+            <p>By Marouschka, <time datetime="2026-11-18">2026 Nov 18th</time></p>
+            <p>Timmy is the absolute cutest. He might not like hearing that, but his little grumpy face makes him even cuter.</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <h3>"My favourite!"</h3>
+            <p>★★★★★</p>
+            <p>By ECGW, <time datetime="2026-10-31">2026 Oct 31st</time></p>
+            <p>Timmy is definitely my favourite jellycat I’ve gotten so far. I love his little grumpy face. He’s the perfect size and very soft!</p>
+          </article>
+        </li>
+        <!-- Kopieer de <li> hierboven voor meer reviews -->
+      </ul>
+
+      <button>More Reviews</button>
+    </section>
+
+    <!-- Tabbladen met producten -->
+    <section>
+      <ul>
+        <li><h2><button>Meet My Friends</button></h2></li>
+        <li><h2><button>Trending</button></h2></li>
+      </ul>
+
+      <button aria-label="Previous">‹</button>
+      <ul>
+        <li>
+          <article>
+            <a href="#">
+              <img src="images/product-amuseables-peanut.jpg" alt="">
+              <h3>Amuseables Peanut</h3>
+            </a>
+            <p>€20.00</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <a href="#">
+              <img src="images/product-munro-scottie-dog.jpg" alt="">
+              <h3>Munro Scottie Dog</h3>
+            </a>
+            <p>€38.00</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <a href="#">
+              <img src="images/product-leola-bear.jpg" alt="">
+              <h3>Leola Bear</h3>
+            </a>
+            <p>€32.00</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <a href="#">
+              <img src="images/product-peanut-penguin.jpg" alt="">
+              <h3>Peanut Penguin</h3>
+            </a>
+            <p>€20.00</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <a href="#">
+              <img src="images/product-tawoola-owl.jpg" alt="">
+              <h3>Tawoola Owl</h3>
+            </a>
+            <p>€60.00</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <a href="#">
+              <img src="images/product-pinecone-wreath.jpg" alt="">
+              <h3>Amuseables Pinecone Wreath</h3>
+            </a>
+            <p>€72.00</p>
+          </article>
+        </li>
+      </ul>
+      <button aria-label="Next">›</button>
+    </section>
+
+    <!-- Recently Viewed -->
+    <section>
+      <h2>Recently Viewed</h2>
+      <button aria-label="Previous">‹</button>
+      <ul>
+        <li>
+          <article>
+            <a href="product.html">
+              <img src="images/product-timmy-turtle.jpg" alt="">
+              <h3>Timmy Turtle</h3>
+            </a>
+            <p>€50.00</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <a href="#">
+              <img src="images/product-pinecone-tree.jpg" alt="">
+              <h3>Amuseables Pinecone Tree</h3>
+            </a>
+            <p>€84.00</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <a href="#">
+              <img src="images/product-tawoola-owl.jpg" alt="">
+              <h3>Tawoola Owl</h3>
+            </a>
+            <p>€60.00</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <a href="#">
+              <img src="images/product-leola-bear.jpg" alt="">
+              <h3>Leola Bear</h3>
+            </a>
+            <p>€32.00</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <a href="#">
+              <img src="images/product-munro-scottie-dog.jpg" alt="">
+              <h3>Munro Scottie Dog</h3>
+            </a>
+            <p>€38.00</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <a href="#">
+              <img src="images/product-amuseables-peanut.jpg" alt="">
+              <h3>Amuseables Peanut</h3>
+            </a>
+            <p>€20.00</p>
+          </article>
+        </li>
+      </ul>
+      <button aria-label="Next">›</button>
+    </section>
+
+    <!-- Kerstbezorging-banner (was eerst de Purrks-banner) -->
+    <section>
+      <img src="images/kerst-bezorging.jpg" alt="Bashful Bunny and Bella Bunny racing down a snowy bobsleigh track">
+      <h2>Joy, in time for Christmas</h2>
+      <p>Avoid a grump that lasts all season (Timmy Turtle aside) to ensure your Jellycats join the festive fun in time.</p>
+      <p><strong>Please note that orders are taking longer than usual due to high demand.</strong></p>
+      <dl>
+        <dt>Europe – Standard:</dt>
+        <dd>Please check the FAQ</dd>
+        <dt>Europe – Express:</dt>
+        <dd>2 pm (GMT) Thursday, 17th December</dd>
+        <dt>International – Standard:</dt>
+        <dd>Please check the FAQ</dd>
+        <dt>International – Express:</dt>
+        <dd>Please check the FAQ</dd>
+        <dt>Personalised items:</dt>
+        <dd>Please check the FAQ</dd>
+      </dl>
+      <p>You’ll get extended Christmas returns until 31st January in case any Jellycat pals need to make a return journey (although, we're sure you'll love them!).</p>
+      <p>Questions, queries or quandaries? Head to the customer service FAQs.</p>
+      <a href="https://eujellycat.zendesk.com/hc/en-gb/sections/17966954974237-Shipping-Delivery">See all Christmas delivery details</a>
+    </section>
+
+  </main>
+
+
+  <!-- ========== NIEUWSBRIEF (zelfde als homepage) ========== -->
+  <section>
+    <h2>Sign up for joy delivered to your inbox</h2>
+    <p>Sign up for our email newsletter to get the hot Jellycat news in your inbox, including new character launches, events, and other exciting updates. You can unsubscribe at any time. When you sign up, you agree to Jellycat’s <a href="https://eu.jellycat.com/privacy-cookies">Privacy Policy</a>.</p>
+    <form>
+      <label>
+        Email address
+        <input type="email" placeholder="Enter your email address here">
+      </label>
+      <button type="submit">Join Now</button>
+    </form>
+  </section>
+
+
+  <!-- ========== FOOTER (zelfde als homepage) ========== -->
+  <footer>
+
+    <section>
+      <h2>Shop Globally</h2>
+      <ul>
+        <li><a href="#">UK</a></li>
+        <li><a href="#">USA, Canada &amp; Mexico</a></li>
+        <li><a href="#">Germany</a></li>
+        <li><a href="#">France</a></li>
+        <li><a href="#">Korea</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Shopping</h2>
+      <ul>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Delivery</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Gifting Options</a></li>
+        <li><a href="#">Safety &amp; Care</a></li>
+        <li><a href="#">How We Measure</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>About</h2>
+      <ul>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Jelly Journal</a></li>
+        <li><a href="#">Jellycat Purrks</a></li>
+        <li><a href="#">Events &amp; Experiences</a></li>
+        <li><a href="#">Press &amp; PR</a></li>
+        <li><a href="#">Find a Stockist</a></li>
+        <li><a href="#">Jelly Jobs</a></li>
+        <li><a href="#">Newsletter Sign Up</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Legal</h2>
+      <ul>
+        <li><a href="#">Modern Slavery Statement</a></li>
+        <li><a href="#">Privacy &amp; Cookie Policy</a></li>
+        <li><a href="#">Online Shopping Terms &amp; Conditions</a></li>
+        <li><a href="#">Website Terms of Use</a></li>
+        <li><a href="#">Brand Protection Statement</a></li>
+        <li><a href="#">Corporate Responsibility</a></li>
+        <li><a href="#">Jellycat Purrks Terms &amp; Conditions</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Follow us for the joy of it</h2>
+      <ul>
+        <li><a href="#">TikTok</a></li>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">Twitter</a></li>
+      </ul>
+    </section>
+
+    <p>Schoolproject: namaak van jellycat.com, geen echte winkel.</p>
+
+  </footer>
+
+  <script defer src="scripts/script.js"></script>
+</body>
+</html>
